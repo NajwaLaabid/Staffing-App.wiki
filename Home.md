@@ -1,3 +1,3 @@
 # Staffing App Wiki
 
-This wiki provides information about the configuration required to run the project.
+This wiki holds information intended for the developers of the project, such as typical commands used with django and/or github.
